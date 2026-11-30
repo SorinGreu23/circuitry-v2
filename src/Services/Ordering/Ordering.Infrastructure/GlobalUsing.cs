@@ -1,6 +1,1 @@
-﻿namespace Ordering.Infrastructure;
-
-public class GlobalUsing
-{
-    
-}
+﻿global using Ordering.Infrastructure.Data;
