@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/Circuitry.BuildingBlocks/Circuitry.BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/Basket/">
+    <Project Path="Services/Basket/Basket.API/Basket.API.csproj" />
+  </Folder>
+  <Folder Name="/Services/Catalog/">
+    <Project Path="Services/Catalog/Catalog.API/Catalog.API.csproj" />
+  </Folder>
+  <Folder Name="/Services/Discount/">
+    <Project Path="Services/Discount/Discount.Grpc/Discount.Grpc.csproj" />
+  </Folder>
+  <Folder Name="/Services/Ordering/">
+    <Project Path="Services/Ordering/Ordering.API/Ordering.API.csproj" />
+    <Project Path="Services/Ordering/Ordering.Application/Ordering.Application.csproj">
+      <BuildDependency Project="BuildingBlocks/Circuitry.BuildingBlocks/Circuitry.BuildingBlocks.csproj" />
+      <BuildDependency Project="Services/Ordering/Ordering.Domain/Ordering.Domain.csproj" />
+    </Project>
+    <Project Path="Services/Ordering/Ordering.Domain/Ordering.Domain.csproj" />
+    <Project Path="Services/Ordering/Ordering.Infrastructure/Ordering.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
